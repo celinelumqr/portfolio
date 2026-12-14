@@ -65,12 +65,13 @@ Designed and programmed independently in 72 hours using Ubisoft's minimalist C++
         {
             title: "Golfers of the Galaxy",
             tagline: "All golfers start somewhere.",
-            tags: ["C++", "Game Design", "Programming"],
+            tags: ["C++", "raylib", "Game Design", "Programming"],
             thumbnail: require("../static/images/golfers-galaxy.png"),
-            details: `Golfers of the Galaxy is a 2D physics-based minigolf game set among rotating planets, each exerting its own gravitational pull. Players click and drag to aim their shots, navigating planetary rotation and gravity to reach the hole.
+            details: `Golfers of the Galaxy is a 2D physics-based minigolf game featuring 18 handcrafted holes across rotating planets. Players must account for planetary rotation and gravitational pull to navigate obstacles, curve their shots, and reach the hole at a low enough velocity.
 
-Designed and programmed independently in 96 hours for the Ubisoft NEXT competition, using Ubisoft's minimalist C++ API. I developed the game's physics-based mechanics and level system, including a playable level built around the interaction between gravity and planetary rotation.`,
+Designed and programmed independently in C++ using raylib. I implemented a custom physics system simulating planetary gravity, surface collisions, and rotational movement, alongside a real-time trajectory prediction system that allows players to preview their shots. I also developed the level progression, scorecard, and persistent save systems.`,
             links: {
+                itch: "https://serenecaelum.itch.io/golfers-of-the-galaxy"
             }
         },
         {
